@@ -1,0 +1,41 @@
+*{
+    border: border-box;
+    background-color: steelblue;
+}
+body{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    height: 600px;
+}
+.empty{
+    height: 100px;
+    width: 100px;
+    background-color: white;
+    border: 2px solid black;
+}
+.fill{
+    background-image: url("C:/Users/Administrator/Desktop/Frontend/Portfolio-Website/Drag N Drop/download.png");
+    height: 100px;
+    width: 100px;
+    background-position: cover;
+}
+
+.hover{
+    background-color: black;
+    border-color: white;
+    border-style: dashed;
+}
+
+.dotted-border{
+    border: 2px dotted gray;
+}
+
+@media(max-width:650px){
+    body{
+        flex-direction: column;
+    }
+}
+
